@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sets the character encoding for proper text display -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes the page responsive on mobile devices -->
+    <title>Facebook Login Clone</title>
+    <!-- Title shown in browser tab -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Linking external CSS file -->
+  </head>
+  <body>
+    <!-- Main container holding the layout -->
+    <div class="container flex">
+      <!-- Facebook page layout section -->
+      <div class="facebook-page flex">
+        <!-- Left side: branding text -->
+        <div class="text">
+          <h1>facebook</h1>
+          <!-- Facebook logo text -->
+          <p>Connect with friends and the world</p>
+          <p>around you on Facebook.</p>
+        </div>
+
+        <!-- Login form -->
+        <form action="#">
+          <!-- Email or phone input field -->
+          <input type="email" placeholder="Email or phone number" required />
+
+          <!-- Password input field -->
+          <input type="password" placeholder="Password" required />
+
+          <div class="link">
+            <!-- Login button -->
+            <button type="submit" class="login">Login</button>
+
+            <!-- Link for users who forgot their password -->
+            <a href="#" class="forgot">Forgot password?</a>
+          </div>
+
+          <hr />
+          <!-- Divider line -->
+
+          <!-- Button/link to create a new Facebook account -->
+          <div class="button">
+            <a href="#">Create new account</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
